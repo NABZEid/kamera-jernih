@@ -1,0 +1,31 @@
+name: kamera_jernih
+description: Kamera jernih dengan preset, zoom 0.6x dan stabilisator video.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0+2
+  gal: ^2.3.0
+  image: ^4.2.0
+  path_provider: ^2.1.4
+  ffmpeg_kit_flutter_new: any
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/logo.png"
+  adaptive_icon_background: "#0B0D10"
+  adaptive_icon_foreground: "assets/logo_fg.png"
